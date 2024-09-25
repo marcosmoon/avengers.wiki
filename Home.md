@@ -3,6 +3,6 @@
 Hola mundo
 
 ## Para mas informacion 
-escribame aqui
+[Escribame aqui](Contact)
 
 
